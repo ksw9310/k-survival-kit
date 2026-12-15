@@ -1,3 +1,4 @@
+import { immigrationHours, immigrationEvening } from '@/lib/immigration-contact';
 import { PageContent } from '@/types/content';
 
 export const healthContent: PageContent = {
@@ -56,7 +57,7 @@ export const healthContent: PageContent = {
         '119 — Cứu thương và cứu hỏa (có hỗ trợ tiếng Anh cơ bản)',
         '112 — Cảnh sát (khẩn cấp hình sự)',
         '1339 — Đường dây tư vấn y tế, 24 giờ (một số hỗ trợ tiếng Anh)',
-        '1345 — Đường dây hỗ trợ người nước ngoài, 24 giờ, đa ngôn ngữ',
+        `1345 — Đường dây xuất nhập cảnh: ${immigrationHours.vi}. ${immigrationEvening.vi}`,
         'Số trung tâm y tế trường đại học — hữu ích cho các trường hợp không khẩn cấp',
       ],
       tip: 'Lưu tất cả các số này vào điện thoại ngay bây giờ. Trong tình huống khẩn cấp thực sự, mỗi giây đều quan trọng.',

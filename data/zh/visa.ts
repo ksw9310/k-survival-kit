@@ -1,3 +1,4 @@
+import { immigrationHours, immigrationEvening } from '@/lib/immigration-contact';
 import { PageContent } from '@/types/content';
 
 export const visaContent: PageContent = {
@@ -50,7 +51,7 @@ export const visaContent: PageContent = {
         '在 immigration.go.kr 查询最近的事务所，或使用 HiKorea 在线办理',
         '到场后取号等待，繁忙日可能需等待1至3小时',
         '每份材料带原件和复印件',
-        '外国人咨询热线（英语）：1345（24小时，免费）',
+        `外国人综合咨询中心：1345（${immigrationHours.zh}）。${immigrationEvening.zh}`,
       ],
       tip: '建议周二或周三一早前往，这两天通常人较少。',
     },

@@ -1,3 +1,4 @@
+import { immigrationHours, immigrationEvening } from '@/lib/immigration-contact';
 import { PageContent } from '@/types/content';
 
 export const healthContent: PageContent = {
@@ -56,7 +57,7 @@ export const healthContent: PageContent = {
         '119 — Ambulance and fire (operators have basic English assistance available)',
         '112 — Police (criminal emergencies)',
         '1339 — Medical advice hotline, 24 hours (some English support)',
-        '1345 — Foreign residents helpline, 24 hours, multilingual',
+        `1345 — Immigration helpline: ${immigrationHours.en}. ${immigrationEvening.en}`,
         'Your university health center number — useful for non-emergencies during campus hours',
       ],
       tip: 'Save all of these in your phone now. In a real emergency, every second matters.',

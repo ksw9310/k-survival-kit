@@ -1,3 +1,4 @@
+import { immigrationHours, immigrationEvening } from '@/lib/immigration-contact';
 import { PageContent } from '@/types/content';
 
 export const visaContent: PageContent = {
@@ -52,7 +53,7 @@ export const visaContent: PageContent = {
         'Найди ближайшее управление на immigration.go.kr или воспользуйся порталом HiKorea',
         'При входе возьми талон — в загруженные дни ждать придётся 1–3 часа',
         'Приноси оригиналы и копии всех документов',
-        'Горячая линия для иностранцев (на английском): 1345 (круглосуточно, бесплатно)',
+        `Миграционная справочная: 1345 (${immigrationHours.ru}). ${immigrationEvening.ru}`,
       ],
       tip: 'Приходи рано утром во вторник или среду — в эти дни обычно меньше людей.',
     },

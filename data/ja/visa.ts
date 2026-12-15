@@ -1,3 +1,4 @@
+import { immigrationHours, immigrationEvening } from '@/lib/immigration-contact';
 import { PageContent } from '@/types/content';
 
 export const visaContent: PageContent = {
@@ -51,7 +52,7 @@ export const visaContent: PageContent = {
         'immigration.go.krで最寄りの事務所を確認、またはHiKoreaでオンライン手続きも可能',
         '番号札を取って待ちます。混雑時は1〜3時間かかることもあります',
         '書類はすべて原本とコピーを用意してください',
-        '外国人総合案内センター（英語対応）：1345（24時間、無料）',
+        `外国人総合案内センター：1345（${immigrationHours.ja}）。${immigrationEvening.ja}`,
       ],
       tip: '火曜か水曜の朝早めに行くのがおすすめです。比較的空いていることが多いです。',
     },

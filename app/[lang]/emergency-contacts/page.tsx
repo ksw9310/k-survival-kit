@@ -1,3 +1,4 @@
+import { immigrationHours, immigrationEvening } from '@/lib/immigration-contact';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { isValidLocale } from '@/lib/i18n';
@@ -209,20 +210,8 @@ const CONTACT_SECTIONS: ContactSection[] = [
           ja: 'ビザ・在留・出入国の問い合わせ。多言語対応。',
           vi: 'Thị thực, cư trú và câu hỏi nhập cư. Hỗ trợ đa ngôn ngữ.',
         },
-        available: {
-          en: '24 hours',
-          zh: '24小时',
-          ru: '24 часа',
-          ja: '24時間',
-          vi: '24 giờ',
-        },
-        note: {
-          en: '16 languages including English',
-          zh: '含英语在内共16种语言',
-          ru: '16 языков, включая английский',
-          ja: '英語含む16言語対応',
-          vi: '16 ngôn ngữ bao gồm tiếng Anh',
-        },
+        available: immigrationHours,
+        note: immigrationEvening,
       },
       {
         number: '1330',

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { isValidLocale, type Lang } from '@/lib/i18n';
+import { isValidLocale } from '@/lib/i18n';
 import RelatedPosts from '@/components/RelatedPosts';
 import { notFound } from 'next/navigation';
 import PageHero from '@/components/PageHero';
@@ -131,6 +131,7 @@ export default async function GettingStartedPage({ params }: Props) {
         subtitle={content.subtitle}
       />
 
+      <FirstWeekChecklist lang={lang} />
       <SectionGrid items={content.cards} />
       <NearbyStrip
         lang={lang}
@@ -140,7 +141,6 @@ export default async function GettingStartedPage({ params }: Props) {
           { icon: '🏪', label: 'Convenience Store', category: 'convenience' },
         ]}
       />
-      <FirstWeekChecklist lang={lang as string} />
 
       <div className="bg-slate-50 px-4 py-8 max-w-4xl mx-auto space-y-6">
         <AffiliateBanner

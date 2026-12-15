@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { getDictionary } from '@/data';
+import { firstWeekHref, firstWeekLabels } from '@/lib/first-week';
 import type { Lang } from '@/lib/i18n';
 
 export default function Hero({ lang }: { lang: Lang }) {
@@ -51,10 +52,10 @@ export default function Hero({ lang }: { lang: Lang }) {
         {/* CTA Buttons */}
         <div className="mt-10 flex flex-wrap justify-center gap-4">
           <Link
-            href={`/${lang}/getting-started`}
+            href={firstWeekHref(lang)}
             className="group inline-flex items-center gap-2 rounded-xl bg-yellow-300 px-7 py-3.5 font-bold text-slate-900 shadow-lg shadow-yellow-300/25 transition-all hover:-translate-y-1 hover:shadow-xl hover:shadow-yellow-300/30"
           >
-            <span>{t.hero.primaryCta}</span>
+            <span>{firstWeekLabels[lang]}</span>
             <span className="transition-transform group-hover:translate-x-1">
               →
             </span>
