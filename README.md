@@ -1,18 +1,19 @@
 # K-Survival Kit
 
-한국에 정착하는 외국인을 위한 다국어 생활 가이드 웹서비스.
+한국에 정착하는 외국인을 위한 다국어 생활 가이드 웹서비스입니다.
+
+[서비스 보기](https://www.ksurvivalkit.com/en)
+
+## 주요 구현 범위
+
+- 다국어 경로와 정착 가이드
+- 체크리스트 및 주변 탐색 화면
+- 커뮤니티 관련 화면 및 API
+- 검색 엔진용 robots 및 sitemap 구성
 
 ## 기술 스택
 
 Next.js · React · TypeScript · Supabase
-
-## 구현 범위
-
-다국어 경로, 정착 가이드, 체크리스트, 탐색 및 커뮤니티 관련 화면
-
-## 서비스
-
-- https://www.ksurvivalkit.com/en
 
 ## 로컬 실행
 
@@ -21,47 +22,13 @@ npm install
 npm run dev
 ```
 
-프로젝트에 필요한 환경변수는 별도로 설정합니다. 운영 환경의 비밀키, 사용자 데이터, 인증 정보는 커밋하지 않습니다. 실제 배포 환경과 기능별 설정은 프로젝트 구성에 따라 다를 수 있습니다.
+브라우저에서 http://localhost:3000 을 엽니다. 환경변수는 프로젝트 코드에서 요구하는 값에 맞춰 별도로 설정합니다. 운영 비밀키, 인증 정보 및 사용자 데이터는 저장소에 커밋하지 않습니다.
 
-## 기존 개발 문서
-
-<<<<<<< HEAD
-# k-survival-kit
-=======
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
-
-## Getting Started
-
-First, run the development server:
+## 빌드 및 정적 검사
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run build
+npm run lint
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
->>>>>>> 2a89e74 (Initial commit from Create Next App)
+언어 전환, 콘텐츠와 경로 일관성, 체크리스트, 주변 탐색 및 커뮤니티 기능은 배포 환경과 설정에 따라 개별 검증이 필요합니다.
